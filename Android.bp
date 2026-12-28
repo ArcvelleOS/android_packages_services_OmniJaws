@@ -44,10 +44,6 @@ android_app {
     shrink_resources: true,
   },
 
-  required: [
-    "default_permissions_org.omnirom.omnijaws",
-  ],
-
   optional_uses_libs: [
     "org.apache.http.legacy",
     "androidx.window.extensions",
